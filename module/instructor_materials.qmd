@@ -28,7 +28,8 @@ Please request access to the key below by emailing **gems at fredhutch.org**.
 
 # **Instructor Tips**
 
-We'll add comments from our pilot instructors here as we receive them.
+Pilot instructors have suggested pooling results from simulations so that students can see class-wide results for the drift and natural selection simulations. While individual simulations of these forces may not yield the expected results, looking at many simulations together offer a very clear picture for the students.
+
 
 # **Have you used this activity? Tell us how it went!**
 
