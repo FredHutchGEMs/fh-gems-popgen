@@ -1,4 +1,12 @@
 
 # **Required Materials**
 
-Vestibulum mollis tempus commodo. Sed maximus mauris ipsum, a convallis velit rutrum a. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Vivamus malesuada turpis ac augue tempor, id vulputate justo interdum. 
+Students will need a device that accesses the internet. 
+
+::: callout-warning
+## This content contains URLs
+
+We suggest confirming links are still active prior to running this activity.
+
+Link: [PopGen Fishbowl simulator](https://virtualbiologylab.org/ModelsHTML5/PopGenFishbowl/PopGenFishbowl.html).
+:::

@@ -4,6 +4,12 @@ Describe the module.
 
 # **Description**
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas rhoncus turpis ac tellus iaculis laoreet. Fusce nec augue lobortis, luctus felis a, viverra odio. Proin sollicitudin sodales urna, a elementum velit cursus at. Nunc dapibus, lacus sed fringilla laoreet, dolor nibh facilisis eros, eu placerat sapien dui at enim.
+This module uses the [PopGen Fishbowl simulator](https://virtualbiologylab.org/ModelsHTML5/PopGenFishbowl/PopGenFishbowl.html) to model natural selection and genetic drift, as well as explore whether populations are at Hardy-Weinberg equilibrium. 
+This activity provides a visual, dynamic way to observe evolution in action.
+
+This activity was adapted from an original activity by Rosa Alcazar and Stephanie Coffman of Clovis Community College. Introductory Information are derivatives of the following works: 
+
+- “Darwin, Evolution and Natural Selection” by Khan Academy licensed CC BY-NC-SA 4.0. 
+- “Allele Frequency and the Gene Pool” by Khan Academy licensed CC BY-NC-SA 4.0. 
 
 [Student Activity](module/student_activity.qmd){.nav-button} [Instructor Materials](module/instructor_materials.qmd){.nav-button} [Adapt this Activity!](module/adapt_materials.qmd){.nav-button}
