@@ -1,5 +1,6 @@
 ---
-title: "**Instructor Guide: {MODULE NAME}**"
+title: "**Instructor Guide: Population Genetics: Fish Pond Simulator**"
 ---
 
 # **Adapting this Activity**
+
