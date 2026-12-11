@@ -1,0 +1,23 @@
+{
+  "module/student_activity.qmd": {
+    "student_activity.html": "f084002c"
+  },
+  "module/chi_square_by_hand.qmd": {
+    "chi_square_by_hand.html": "302ab69e"
+  },
+  "module/instructor_materials.qmd": {
+    "instructor_materials.html": "dc1947ec"
+  },
+  "module/adapt_materials.qmd": {
+    "adapt_materials.html": "36b2ff17"
+  },
+  "module/chi_square_google_sheets.qmd": {
+    "chi_square_google_sheets.html": "1fd4f0fd"
+  },
+  "module/chi_square_excel.qmd": {
+    "chi_square_excel.html": "8cc59c15"
+  },
+  "index.qmd": {
+    "index.html": "6fecd0b8"
+  }
+}
