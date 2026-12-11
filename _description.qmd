@@ -12,4 +12,4 @@ This activity was adapted from an original activity by Rosa Alcazar and Stephani
 - “Darwin, Evolution and Natural Selection” by Khan Academy licensed CC BY-NC-SA 4.0. 
 - “Allele Frequency and the Gene Pool” by Khan Academy licensed CC BY-NC-SA 4.0. 
 
-[Student Activity](module/student_activity.qmd){.nav-button} [Instructor Materials](module/instructor_materials.qmd){.nav-button} [Adapt this Activity!](module/adapt_materials.qmd){.nav-button}
+[Student Activity](module/student_activity.qmd){.nav-button} [Instructor Materials](module/instructor_materials.qmd){.nav-button} <!--[Adapt this Activity!](module/adapt_materials.qmd){.nav-button}-->
