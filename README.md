@@ -14,18 +14,26 @@ Describe the module.
 
 # **Description**
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas
-rhoncus turpis ac tellus iaculis laoreet. Fusce nec augue lobortis,
-luctus felis a, viverra odio. Proin sollicitudin sodales urna, a
-elementum velit cursus at. Nunc dapibus, lacus sed fringilla laoreet,
-dolor nibh facilisis eros, eu placerat sapien dui at enim.
+This module uses the [PopGen Fishbowl
+simulator](https://virtualbiologylab.org/ModelsHTML5/PopGenFishbowl/PopGenFishbowl.html)
+to model natural selection and genetic drift, as well as explore whether
+populations are at Hardy-Weinberg equilibrium. This activity provides a
+visual, dynamic way to observe evolution in action.
+
+This activity was adapted from an original activity by Rosa Alcazar and
+Stephanie Coffman of Clovis Community College. Introductory Information
+are derivatives of the following works:
+
+-   “Darwin, Evolution and Natural Selection” by Khan Academy licensed
+    CC BY-NC-SA 4.0.
+-   “Allele Frequency and the Gene Pool” by Khan Academy licensed CC
+    BY-NC-SA 4.0.
 
 <a href="module/student_activity.qmd" class="nav-button">Student
 Activity</a>
 <a href="module/instructor_materials.qmd" class="nav-button">Instructor
 Materials</a>
-<a href="module/adapt_materials.qmd" class="nav-button">Adapt this
-Activity!</a>
+<!--[Adapt this Activity!](module/adapt_materials.qmd){.nav-button}-->
 <!-- DESC:END -->
 
 <!-- Learning Objectives -->
@@ -35,13 +43,14 @@ Activity!</a>
 
 # **Learning Objectives**
 
-1.  Praesent eleifend rhoncus nulla.
+1.  Determine if a population is in Hardy-Weinberg equilibrium
 
-2.  Duis aliquam, urna eu scelerisque tincidunt.
+2.  Compare and contrast natural selection and genetic drift
 
-3.  Nisi turpis tincidunt nunc, quis volutpat elit urna a massa.
+3.  Predict outcomes of interactions between genotypes and environmental
+    pressures
 
-4.  Phasellus facilisis erat non risus ullamcorper.
+4.  Calculate statistical significance of observed data
 <!-- LO:END -->
 
 # Encountering problems?
