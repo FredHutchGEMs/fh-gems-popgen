@@ -2,10 +2,10 @@
 
 # **Learning Objectives**
 
-1. Praesent eleifend rhoncus nulla. 
+1.  Determine if a population is in Hardy-Weinberg equilibrium
 
-2. Duis aliquam, urna eu scelerisque tincidunt.
+2.  Compare and contrast natural selection and genetic drift
 
-3. Nisi turpis tincidunt nunc, quis volutpat elit urna a massa. 
+3. Predict outcomes of interactions between genotypes and environmental pressures
 
-4. Phasellus facilisis erat non risus ullamcorper.
+4. Calculate statistical significance of observed data
