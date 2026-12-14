@@ -7,7 +7,7 @@ website:
   navbar:
     left:
     - text: Student Activity
-      href: index.qmd
+      href: https://genomicseducation.org/fh-gems-popgen/module/student_activity.html
     - text: All Modules
       href: https://genomicseducation.org/modules.html
   google-analytics: "XXX"
