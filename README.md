@@ -1,5 +1,5 @@
 
-# {💎 Population Genetics: Fish Pond Simulator}
+# 💎 Population Genetics: Fish Pond Simulator
 
 This source code renders the module [{Module name}]({url the module renders to}). This Module is part of the Genomics Education Modules (GEMs) Program, led by [Fred Hutch Cancer Center](https://www.fredhutch.org/en.html). You can find out more about the project at [genomicseducation.org](https://genomicseducation.org).
 
