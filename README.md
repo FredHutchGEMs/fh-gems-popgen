@@ -1,7 +1,7 @@
 
-# 💎 Population Genetics: Fish Pond Simulator
+# 💎 Genomics Education Modules: Population Genetics
 
-This source code renders the module [{Module name}]({url the module renders to}). This Module is part of the Genomics Education Modules (GEMs) Program, led by [Fred Hutch Cancer Center](https://www.fredhutch.org/en.html). You can find out more about the project at [genomicseducation.org](https://genomicseducation.org).
+This source code renders the module [Population Genetics: Fish Pond Simulator](https://genomicseducation.org/fh-gems-popgen/). This Module is part of the Genomics Education Modules (GEMs) Program, led by [Fred Hutch Cancer Center](https://www.fredhutch.org/en.html). You can find out more about the project at [genomicseducation.org](https://genomicseducation.org).
 
 If you would like to contribute to this material, file a GitHub issue or pull request in this repository or get in touch with us at **gems at fredhutch.org**.
 
