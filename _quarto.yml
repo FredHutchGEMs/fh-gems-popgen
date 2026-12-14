@@ -3,11 +3,11 @@ project:
   output-dir: docs
   
 website:
-  title: "Population Genetics: Fish Pond Simulator"
+  title: "{MODULE NAME}"
   navbar:
     left:
     - text: Student Activity
-      href: https://genomicseducation.org/fh-gems-popgen/module/student_activity.html
+      href: index.qmd
     - text: All Modules
       href: https://genomicseducation.org/modules.html
   google-analytics: "XXX"
