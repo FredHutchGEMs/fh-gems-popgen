@@ -1,5 +1,5 @@
 ---
-title: "**Instructor Guide: Population Genetics: Fish Pond Simulator**"
+title: "**Overview: Population Genetics: Fish Pond Simulator**"
 ---
 
 {{< include _description.qmd >}}
